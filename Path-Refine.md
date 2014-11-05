@@ -4,7 +4,7 @@ This module is intended to apply changes in a VISTA network and incorporate hint
 python path_refine.py db_server network user password gtfs_path path_match.csv hints.csv > new_path_match.csv
 ```
 
-The hints file parameter is optional.  When a hints file is used, however, it must contain this CSV columns:
+The hints file parameter is optional.  When a hints file is used, however, it must contain these CSV columns:
 
 * **route_id:** The bus route ID corresponding to that of the GTFS routes.txt file that is to receive these hints.  In the module, the GTFS shapes that use this route ID are identified and iterated.
 * **hint_seq:** This number is used to keep the hints in order.  It may be any series of integers.
