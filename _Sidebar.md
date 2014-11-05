@@ -1,4 +1,4 @@
-* Introduction
-  * [[ Home ]]
-  * [[ Abstract ]]
-  * [[ Theory of Operation ]]
+## Introduction
+* [[ Home ]]
+* [[ Abstract ]]
+* [[ Theory of Operation ]]
