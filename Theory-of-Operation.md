@@ -2,20 +2,22 @@ The theory of operation will be briefly described via an example workflow.
 
 Example: one already has a node-link network that covers the geographic area that is to be simulated.  One obtains a GTFS set from the region's transit agency for a particular recorded day.  The Path Match module is run to attempt to map the GTFS set to the network.  A Problem Report is then made to see where faults exist within either the network (e.g. missing links) or the GTFS set (e.g. insufficient shape GPS points).  Fixes are applied to the network.  If hint points are needed to make a fix, such as making up for missing points in the GTFS set, then Path Refine is run to reroute according to the hints.  Then, Transit GTFS produces a series of files that are imported into a transit traffic simulator.
 
-This is an example of a Path Match, Problem Report, Path Refine, and Transit GTFS workflow in a Linux shell:
+This is an example of a Path Match, Problem Report, Path Refine, and Transit GTFS workflow in a Linux shell.  The code is currently set up to retrieve the underlying node-link roadway network representation from a database defined by the [vista-def.sql](https://github.com/ut-ctr-nmc/nmc-map-matcher) file.
 
-    # Perform initial path match:
-    python path_match.py mydbserver my_network my_user my_password ~/my_gtfs > ~/path_match.csv
+```bash
+# Perform initial path match:
+python path_match.py mydbserver my_network my_user my_password ~/my_gtfs > ~/path_match.csv
 
-    # Generate a problem report:
-    python problem_report.py mydbserver my_network my_user my_password ~/my_gtfs ~/path_match.csv > ~/report.csv
-    # Take the report.csv file and look at it in Google Fusion Table or Microsoft Excel.
+# Generate a problem report:
+python problem_report.py mydbserver my_network my_user my_password ~/my_gtfs ~/path_match.csv > ~/report.csv
+# Take the report.csv file and look at it in Google Fusion Table or Microsoft Excel.
 
-    # Make fixes to the database and create a hints.csv file.  Then, rerun to find the fixes and apply the hints:
-    python path_refine.py mydbserver my_network my_user my_password ~/my_gtfs ~/path_match.csv ~/hints.csv > ~/new_path_match.csv
+# Make fixes to the database and create a hints.csv file.  Then, rerun to find the fixes and apply the hints:
+python path_refine.py mydbserver my_network my_user my_password ~/my_gtfs ~/path_match.csv ~/hints.csv > ~/new_path_match.csv
 
-    # Check again for problems:
-    python problem_report.py mydbserver my_network my_user my_password ~/my_gtfs ~/new_path_match.csv > ~/report.csv
+# Check again for problems:
+python problem_report.py mydbserver my_network my_user my_password ~/my_gtfs ~/new_path_match.csv > ~/report.csv
 
-    # Create traffic simulator output files:
-    python transit_gtfs.py mydbserver my_network my_user my_password ~/my_gtfs ~/new_path_match.csv
+# Create traffic simulator output files:
+python transit_gtfs.py mydbserver my_network my_user my_password ~/my_gtfs ~/new_path_match.csv
+```
