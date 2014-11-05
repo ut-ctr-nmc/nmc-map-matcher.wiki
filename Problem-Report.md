@@ -28,7 +28,6 @@ After importing the CSV file, it is helpful to merge the table with a table the 
 A few caveats in using Google Fusion Tables:
 
 * The ability to import problem report CSV files that correspond with an entire Austin area GTFS set is hit-and-miss.  Sometimes the operations complete and sometimes they do not.  If they do complete, they still take a long time to run.  Better performance can be had if the CSV file that is imported is first slimmed down by removing all Shape IDs that are not needed.
-* Evidently because of UT Austin's deal with Google, Google Fusion Tables may not be used under a @utexas.edu GMail account.  It works fine, however, under a free GMail account.
 * When defining column location data types, it is best to use the feature that allows a pair to be defined.  Watch out, though, to make sure that the secondary column defined for each pair is the correct column.
 * Google Fusion Tables is beta software, and sometimes the table or map displays don't conveniently refresh.
 
