@@ -1,0 +1,18 @@
+This module is responsible for analyzing the results of the Path Match and other GTFS data and outputting files that can be imported into VISTA.  This is how it can be run:
+
+```bash
+python transit_gtfs.py db_server network user password gtfs_path path_match.csv
+```
+
+Output files public.bus_route.csv, public.bus_route_link.csv, and public.bus_stop.csv are written into the current directory.  The bulk of the analysis in this module is in mapping GTFS stop points to VISTA links.  To do this, a subset node-link graph is created from the VISTA links that are spelled out in the path match file, and GTFS stop points are mapped to this graph using a scheme very similar to the mapping that happens in the Path Match module.  This then allows stops to be directly applied to VISTA links.
+
+A key thing to keep in mind is that when the subset node-link graph is created, only the longest contiguous VISTA path is considered, and other path sections are ignored.  It is for this reason that it is ideal to first resolve any restarts before running the Transit GTFS module.
+
+A relevant internal parameter is the DWELLTIME_DEFAULT value defined in transit_gtfs.py (default: 0).  The value assigned to this directly appears in the public.bus_route_link.csv file.  A future improvement would be to consider deriving dwell time from the GTFS stop time data, and making proper adjustments when there are attempts to match more than one stop to a VISTA link.
+
+Messages you may see while running this module include:
+
+* `WARNING: GTFS Trips file expected ## undefined shape IDs.`  This may occur while loading the GTFS trips file in cases where the GTFS shapes file had been sized down by removing unwanted shape IDs.  The GTFS trips that depend upon these missing shapes will therefore be ignored.
+* `WARNING: GTFS Stop Times file expected ## undefined trip IDs.`  Same for GTFS stop times.
+* `WARNING: For shape ID ## from seq. ## through ##, ##% of ## links will be used.`  This signifies that a subset of the VISTA path is analyzed because it contains at least one restart.
+* `WARNING: ## stops have been matched for TripID ##, LinkID ##. Keeping Stop ##, Stop Seq ##.`  This happens if two or more stops are matched to a single VISTA link.  This is a problem because VISTA only allows one stop to be mapped per link and trip ID.  When there are multiple possibilities, the stop that is closest to the corresponding VISTA link is the one that is selected, which has yet to be seen if it is too arbitrary.  There is then one or more corresponding messages that read: `WARNING: Trip tripID ##, stopID ## stop seq. ## will not be in the bus_route_link file.`  A workaround for this is to break a link within VISTA into enough sections that accommodate all of the stops.
