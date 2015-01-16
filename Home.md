@@ -8,3 +8,16 @@ This documentation is preliminary and will be updated soon.  Meanwhile, a number
 This code had been written to support research activities within the Network Modeling Center, and continues to be an active resource for NMC activities.  The two georeference track input formats we've used have been GTFS and GDB-formatted GPS tracks (with limited functionality in terms of how routes are addressed and reused; see source code comments for more information on what these limitations are).  Meanwhile, the underlying node-link map format is a subset of a PostgreSQL database defined according to the [VISTA](http://vistatransport.com/) DTA mesosimulator.  The subset definition is provided in [vista-def.sql](https://github.com/ut-ctr-nmc/nmc-map-matcher/blob/master/vista-def.sql).  Meanwhile, the output formats are a mix of CSV files and VISTA database tables.  Much of the documentation and code refer to node-link roadway network representations as "VISTA networks".
 
 It is fully anticipated that this code would be more useful if the input and output formats are made to be more general.  For example, the input underlying map can be a couple of CSV files; same with the output.  From an architectural perspective, it is important for there to be a well-defined interface for extending the code to accept and output any format.  This and a number of other issues are on the "TO DO" list, and I welcome opportunities to collaborate to make this happen.
+
+## Installation Notes
+This project appears in the TRB Annual Meeting 2015 program as a "practice-ready" paper. While this project contains functioning code, be advised that it isn't quite finished and until some further improvements are made, it may require some programming or database work to interface for your particular application.  The quickest way to get the code running on your computer is to do the following:
+1. Download and install Python 2 (the latest version as of Jan. 2015 is
+   Python 2.7.9)
+2. You may need to install the Psycopg library if you want to use the
+   current database importer. Otherwise you will need to provide your
+   own data importer for your underlying network topology, or wait
+   until this is completed and included in this project.
+3. If you don't want to deal with Git, you can download this project as
+   a ZIP file (available from the GitHub main project page).
+4. Follow the examples in the wiki pages on "Theory of Operation" and
+   so forth.
