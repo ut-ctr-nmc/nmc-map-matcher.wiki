@@ -5,11 +5,11 @@ python path_match.py db_server network user password gtfs_path > path_match.csv
 ```
 
 The command-line parameters are as follows:
-  <tt>db_server</tt>: Hostname or IP address of the server where the PostgreSQL database is hosted 
-  <tt>network</tt>: The name of the database that holds the node-link representation of the underlying roadway network, or map.
-  <tt>user</tt>: The database user name
-  <tt>password</tt>: The database password
-  <tt>gtfs_path</tt>: This is a path to the GTFS files in the local file system. (<tt>path_match.py</tt> only ends up reading the <tt>shapes.txt</tt> file).
+* <tt>db_server</tt>: Hostname or IP address of the server where the PostgreSQL database is hosted 
+* <tt>network</tt>: The name of the database that holds the node-link representation of the underlying roadway network, or map.
+* <tt>user</tt>: The database user name
+* <tt>password</tt>: The database password
+* <tt>gtfs_path</tt>: This is a path to the GTFS files in the local file system. (path_match.py only ends up reading the shapes.txt file).
 
 Currently the module iterates through all shape IDs that are represented in the shapes.txt file in the GTFS set.  If it is necessary to iterate through fewer shape IDs, one can make a backup copy of shapes.txt and remove all undesired shape IDs with a text editor.  Or, in the `main()` function in path_match.py, add a list of desired shape IDs to the end of the call to `pathMatch()`.
 
