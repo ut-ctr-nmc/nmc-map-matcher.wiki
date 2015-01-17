@@ -6,7 +6,7 @@ python path_match.py db_server network user password gtfs_path > path_match.csv
 
 The command-line parameters are as follows:
 * <tt>db_server</tt>: Hostname or IP address of the server where the PostgreSQL database is hosted 
-* <tt>network</tt>: The name of the database that holds the node-link representation of the underlying roadway network, or map.
+* <tt>network</tt>: The name of the database that holds the node-link representation of the underlying roadway network, or map, as specified in vista-def.sql.
 * <tt>user</tt>: The database user name
 * <tt>password</tt>: The database password
 * <tt>gtfs_path</tt>: This is a path to the GTFS files in the local file system. (path_match.py only ends up reading the shapes.txt file).
