@@ -47,6 +47,10 @@ There are a few internal settings within the `pathMatch()` function in path_matc
 * **maxHops:** Maximum number of VISTA links to pursue in a path-finding operation.  This prevents the depth-first pathfinder from getting too carried away.  (Default: 12 hops)
 
 ## Technical Details
+### GTFS Input
+The GTFS input for Path Match only consists of the shapes.txt file within a GTFS file set. Inside the shapes.txt file, only the "ID", "lat", "long", and "sequence" CSV fields as defined in the GTFS specification are expected; the "distance" field is ignored. This information may be pertinent if one wishes to "fake"
+
+### Algorithm
 The Path Match algorithm performs the following steps:
 
 1. The GTFS shapes file is read and loaded into in-memory objects.
