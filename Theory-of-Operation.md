@@ -4,6 +4,10 @@ Example: one already has a node-link network that covers the geographic area tha
 
 This workflow roughly follows this diagram:
 ![Map matching workflow diagram](http://www.academiken.com/assets/nmc-map-matcher/map-matching-workflow.png)
+Specifically:
+* In the "Initial match" stage, one runs Path Match using GTFS shapes and underlying topology as inputs, and then runs a Problem Report.
+* In the "Fix underlying topology" stage, one uses one's own tools or something like Google Fusion Tables to evaluate the problem report and to apply any necessary repairs to the underlying topology.
+* In the "Refine matches" stage, one runs Path Refine to get the final working geolocation mappings to the underlying topology, and ultimately cranks out the final product, such as the output from Transit GTFS.
 
 This is an example of a Path Match, Problem Report, Path Refine, and Transit GTFS workflow in a Linux shell.  The code is currently set up to retrieve the underlying node-link roadway network representation from a database defined by the [vista-def.sql](https://github.com/ut-ctr-nmc/nmc-map-matcher/blob/master/vista-def.sql) file.
 
