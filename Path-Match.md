@@ -48,7 +48,7 @@ There are a few internal settings within the `pathMatch()` function in path_matc
 
 ## Technical Details
 ### GTFS Input
-The GTFS input for Path Match only consists of the shapes.txt file within a GTFS file set. Inside the shapes.txt file, only the "ID", "lat", "long", and "sequence" CSV fields as defined in the GTFS specification are expected; the "distance" field is ignored. This information may be pertinent if one wishes to "fake"
+The GTFS input for Path Match only consists of the shapes.txt file within a GTFS file set. Inside the shapes.txt file, only the "shape_id", "shape_pt_lat", and "shape_pt_lon" CSV fields as defined in the GTFS specification are expected; the "shape_dist_traveled" field is ignored. This information may be pertinent if one wishes to represent one's own series of GPS coordinates as a GTFS shape rather than using a transit agency's GTFS file set, for example.
 
 ### Algorithm
 The Path Match algorithm performs the following steps:
