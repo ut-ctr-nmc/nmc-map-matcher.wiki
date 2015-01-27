@@ -44,7 +44,7 @@ There are a few internal settings within the `pathMatch()` function in path_matc
 * **nonPerpPenalty:** Penalty multiplier for GTFS points that aren't perpendicular to VISTA links.  While endpoints of VISTA links may be considered as candidates for path-matching, VISTA links that are perpendicular to GTFS points are favored.  (Default: 1.5)
 * **limitClosestPoints:** Number of close-proximity VISTA points that are considered for each GTFS point.  Those that are perpendicularly closest to existing VISTA links are prioritized first.  This directly affects the speed of pathfinding.  (Default: 12 points)
 * **limitSimultaneousPaths:** Number of proposed paths to maintain during pathfinding stage.  This is prioritized according to the calculated match cost.  This also directly affects the speed of pathfinding.  (Default: 8 paths)
-* **maxHops:** Maximum number of VISTA links to pursue in a path-finding operation.  This prevents the depth-first pathfinder from getting too carried away.  (Default: 12 hops)
+* **maxHops:** Maximum number of VISTA links to pursue in a path-finding operation.  This prevents the breadth-first pathfinder from getting too carried away.  (Default: 12 hops)
 
 ## Technical Details
 ### GTFS Input
