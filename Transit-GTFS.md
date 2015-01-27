@@ -1,4 +1,4 @@
-This module is responsible for analyzing the results of the Path Match and other GTFS data and outputting files that can be imported into VISTA.  This is how it can be run:
+This module is responsible for dealing with GTFS bus stops for analyzing the results of the Path Match and other GTFS data and outputting files that can be imported into VISTA.  This is how it can be run:
 
 ```bash
 python transit_gtfs.py db_server network user password gtfs_path path_match.csv
