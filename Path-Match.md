@@ -51,6 +51,7 @@ There are a few internal settings within the `pathMatch()` function in path_matc
 The GTFS input for Path Match only consists of the shapes.txt file within a GTFS file set. Inside the shapes.txt file, only the "shape_id", "shape_pt_lat", "shape_pt_lon", and "shape_pt_sequence" CSV fields as defined in the GTFS specification are expected; the "shape_dist_traveled" field is ignored. This information may be pertinent if one wishes to represent one's own series of GPS coordinates as a GTFS shape rather than using a transit agency's GTFS file set, for example.
 
 ### Algorithm
+![Path Match flowchart](http://www.academiken.com/assets/nmc-map-matcher/map-matching-path-match-flowchart.png)
 The Path Match algorithm performs the following steps:
 
 1. The GTFS shapes file is read and loaded into in-memory objects.
