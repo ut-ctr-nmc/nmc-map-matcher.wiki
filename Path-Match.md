@@ -52,6 +52,7 @@ The GTFS input for Path Match only consists of the shapes.txt file within a GTFS
 
 ### Algorithm
 ![Path Match flowchart](http://www.academiken.com/assets/nmc-map-matcher/map-matching-path-match-flowchart.png)
+
 The Path Match algorithm performs the following steps:
 
 1. The GTFS shapes file is read and loaded into in-memory objects.
