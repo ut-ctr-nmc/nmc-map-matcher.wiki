@@ -19,7 +19,7 @@ python path_match.py mydbserver my_network my_user my_password ~/my_gtfs > ~/pat
 python problem_report.py mydbserver my_network my_user my_password ~/my_gtfs ~/path_match.csv > ~/report.csv
 # Take the report.csv file and look at it in Google Fusion Table or Microsoft Excel.
 
-# Make fixes to the database and create a hints.csv file.  Then, rerun to find the fixes and apply the hints:
+# Make fixes to the database and create a hints.csv file.  Then, rerun to find the fixes and apply optional hints:
 python path_refine.py mydbserver my_network my_user my_password ~/my_gtfs ~/path_match.csv ~/hints.csv > ~/new_path_match.csv
 
 # Check again for problems:
