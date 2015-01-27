@@ -37,5 +37,5 @@ These are areas identified for improvement:
 * Currently, there is no convenient way to disable GTFS shape points other than editing the GTFS shapes.txt file and removing undesired points before running the Path Refine module.
 * At the end of the evaluation of a GTFS shape, there is no check to ensure that all hints have been traversed.  As it is, if this happen, it signifies that one or more additional hint points should be placed within the hints file to assist the algorithm in determining the most desired and efficient ordering of GTFS shape points among hint points.
 * It has yet to be determined what should happen to previously-found hint points that are in the path match input file, especially if those hints are no longer in the hints file.  Currently, these previously-found hint points are ignored.
-* As in Path Match, the pathfinder can be sped up by moving to a breadth-first scheme.  (The same pathfinder code is used in both modules).
+* As in Path Match, the pathfinder can be sped up.  (The same pathfinder code is used in both modules).
 * The code can be reorganized to combine the Path Match and Path Refine functions.
