@@ -26,5 +26,5 @@ python path_refine.py mydbserver my_network my_user my_password ~/my_gtfs ~/path
 python problem_report.py mydbserver my_network my_user my_password ~/my_gtfs ~/new_path_match.csv > ~/report.csv
 
 # Create traffic simulator output files:
-python transit_gtfs.py mydbserver my_network my_user my_password ~/my_gtfs ~/new_path_match.csv
+python transit_gtfs.py mydbserver my_network my_user my_password ~/my_gtfs ~/new_path_match.csv -t 06:00:00
 ```
