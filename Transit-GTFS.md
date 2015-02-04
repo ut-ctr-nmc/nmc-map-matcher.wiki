@@ -13,11 +13,11 @@ The command-line parameters are as follows:
 * <tt>-u</tt>: Excludes links upstream of the first valid stop from the public.bus_route_link.csv output
 * <tt>-p</tt>: Outputs a problem report on the stop matches
 
-Output files public.bus_route.csv, public.bus_route_link.csv, and public.bus_stop.csv are written into the current directory.  The bulk of the analysis in this module is in mapping GTFS stop points to VISTA links.  To do this, a subset node-link graph is created from the VISTA links that are spelled out in the path match file, and GTFS stop points are mapped to this graph using a scheme very similar to the mapping that happens in the Path Match module.  This then allows stops to be directly applied to VISTA links.
+Output files public.bus_route.csv, public.bus_route_link.csv, public.bus_stop.csv, public.bus_period.csv and public.bus_frequency.csv are written into the current directory.  The bulk of the analysis in this module is in mapping GTFS stop points to VISTA links.  To do this, a subset node-link graph is created from the VISTA links that are spelled out in the path match file, and GTFS stop points are mapped to this graph using a scheme very similar to the mapping that happens in the Path Match module.  This then allows stops to be directly applied to VISTA links.
 
-A key thing to keep in mind is that when the subset node-link graph is created, only the longest contiguous VISTA path is considered, and other path sections are ignored.  It is for this reason that it is ideal to first resolve any restarts before running the Transit GTFS module.
+A key thing to keep in mind is that when the subset node-link graph is created, only the longest contiguous VISTA path is considered, and other path sections are ignored.  It is for this reason that it is ideal to first resolve any restarts (e.g. discontinuities over the traversal of the underlying topology) before running the Transit GTFS module.
 
-A relevant internal parameter is the DWELLTIME_DEFAULT value defined in transit_gtfs.py (default: 0).  The value assigned to this directly appears in the public.bus_route_link.csv file.  A future improvement would be to consider deriving dwell time from the GTFS stop time data, and making proper adjustments when there are attempts to match more than one stop to a VISTA link.
+A relevant internal parameter is the DWELLTIME_DEFAULT value defined in transit_gtfs.py (default: 0).  The value assigned to this directly appears in the public.bus_route_link.csv file.  A future improvement may be to consider deriving dwell time from the GTFS stop time data, and making proper adjustments when there are attempts to match more than one stop to a VISTA link.
 
 Messages you may see while running this module include:
 
