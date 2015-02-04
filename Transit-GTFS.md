@@ -8,7 +8,7 @@ python transit_gtfs.py dbServer network user password shapePath
 
 The command-line parameters are as follows:
 * <tt>-t</tt>: The zero-reference time that all arrival time outputs are related to. (Note that there is no sense of day here.) Use the format HH:MM:SS.
-* <tt>-e</tt>: The simulation and analysis duration in seconds (86400 by default). <tt>-t</tt> and <tt>-e</tt> filter stops.
+* <tt>-e</tt>: The simulation and analysis duration in seconds (86400 by default). <tt>-t</tt> and <tt>-e</tt> filter stops that are considered for matching.
 * <tt>-c</tt>: Restricts results to specific service IDs (default: none)
 * <tt>-p</tt>: Outputs a problem report on the stop matches
 
