@@ -2,7 +2,7 @@ The NMC Map Matcher is designed to take a set of georeference points, such as GT
 
 Please use the Sidebar to navigate to the page of your choice.
 
-This documentation is preliminary and will be updated soon.  Meanwhile, a number of comments are provided from within the source code that may be of help.
+This documentation continues to be updated.  Also, a number of comments are provided from within the source code that may be of help.
 
 ## Usage Notes
 This code had been written to support research activities within the Network Modeling Center, and continues to be an active resource for NMC activities.  The two georeference track input formats we've used have been GTFS and GDB-formatted GPS tracks (with limited functionality in terms of how routes are addressed and reused; see source code comments for more information on what these limitations are).  Meanwhile, the underlying node-link map format is a subset of a PostgreSQL database defined according to the [VISTA](http://vistatransport.com/) DTA mesosimulator.  The subset definition is provided in [vista-def.sql](https://github.com/ut-ctr-nmc/nmc-map-matcher/blob/master/vista-def.sql).  Meanwhile, the output formats are a mix of CSV files and VISTA database tables.  Much of the documentation and code refer to node-link roadway network representations as "VISTA networks". Because of the way the source code formats names, they're expected to be named as <tt>user_network</tt>, but this behavior can be altered and won't last much longer.
