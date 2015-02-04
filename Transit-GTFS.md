@@ -1,8 +1,16 @@
 This module is responsible for dealing with GTFS bus stops for analyzing the results of the Path Match and other GTFS data and outputting files that can be imported into VISTA.  This is how it can be run:
 
 ```bash
-python transit_gtfs.py db_server network user password gtfs_path path_match.csv
+python transit_gtfs.py dbServer network user password shapePath
+    pathMatchFile -t refDateTime [-e endTime] {[-c serviceID]
+    [-c serviceID] ...} [-p]
 ```
+
+The command-line parameters are as follows:
+  -t: The zero-reference time that all arrival time outputs are related to. (Note that there is no sense of day here.) Use the format HH:MM:SS.
+  -e: The simulation and analysis duration in seconds (86400 by default). -t and -e filter stops.
+  -c: Restricts results to specific service IDs (default: none)
+  -p: Outputs a problem report on the stop matches
 
 Output files public.bus_route.csv, public.bus_route_link.csv, and public.bus_stop.csv are written into the current directory.  The bulk of the analysis in this module is in mapping GTFS stop points to VISTA links.  To do this, a subset node-link graph is created from the VISTA links that are spelled out in the path match file, and GTFS stop points are mapped to this graph using a scheme very similar to the mapping that happens in the Path Match module.  This then allows stops to be directly applied to VISTA links.
 
