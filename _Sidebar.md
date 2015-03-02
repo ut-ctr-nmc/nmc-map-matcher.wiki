@@ -1,6 +1,7 @@
 ## Introduction
 * [[ Home ]]
 * [[ Abstract ]]
+* [[ Introduction ]]
 * [[ Module Overview ]]
 * [[ Theory of Operation ]]
 
