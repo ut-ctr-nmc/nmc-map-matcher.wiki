@@ -1,3 +1,3 @@
-This is a recording of a presentation given on March 2, 2015 at the Data Supported Transportation Operations and Planning (D-STOP) Annual Symposium. D-Stop is a USDOT University Transportation Tier 1 Center at the University of Texas at Austin. See [this website](http://ctr.utexas.edu/research/d-stop/) for more information.
+This is a recording of a presentation given on March 2, 2015 at the Data Supported Transportation Operations and Planning (D-STOP) Annual Symposium. D-STOP is a USDOT University Transportation Tier 1 Center at the University of Texas at Austin. See [this website](http://ctr.utexas.edu/research/d-stop/) for more information.
 
 Please [proceed to the Vimeo site](http://player.vimeo.com/video/120973097) to access this introductory presentation.
