@@ -15,8 +15,8 @@ The problem report contains these columns:
     * **1:** Path restart: No series of links was found in the VISTA network to connect the previous GTFS shape point to the current one.  Perhaps there are missing links in the VISTA network.
     * **2:** The GTFS shape point had been matched perpendicularly to a VISTA link, but its distance from the link is suspiciously far.  Perhaps the VISTA link is not close enough, or the multi-segment support needs to be added.  Regardless, check to see if the VISTA link is the desired one.
     * **3:** The GTFS shape point had been matched to the endpoint of a VISTA link, but its distance is suspiciously far.  Perhaps there are missing links in the VISTA network.  Even so, check to see if the VISTA link is the desired one.
-* **gtfsLat, gtfsLng:** GPS coordinates (in decimal format) for the GTFS shape point
-* **vistaLat, vistaLng:** GPS coordinates for the corresponding VISTA point
+* **gtfsCoords:** GPS coordinates (in decimal format where lat and lng are expressed together separated by a space) for the shape point
+* **vistaCoords:** GPS coordinates for the corresponding point from the underlying topology
 
 ## Visualization
 Analysis of problems can be greatly helped by importing the problem report into Google Fusion Tables.  From there, it is possible to draw GPS points on a Google Map, draw points that are styled according to problem codes, compare GTFS shape GPS point positions to corresponding VISTA point positions, and to filter to desired shape IDs.
@@ -28,7 +28,6 @@ After importing the CSV file, it is helpful to merge the table with a table the 
 A few caveats in using Google Fusion Tables:
 
 * The ability to import problem report CSV files that correspond with an entire Austin area GTFS set is hit-and-miss.  Sometimes the operations complete and sometimes they do not.  If they do complete, they still take a long time to run.  Better performance can be had if the CSV file that is imported is first slimmed down by removing all Shape IDs that are not needed.
-* When defining column location data types, it is best to use the feature that allows a pair to be defined.  Watch out, though, to make sure that the secondary column defined for each pair is the correct column.
 * Google Fusion Tables is beta software, and sometimes the table or map displays don't conveniently refresh.
 
 ## Internal Settings
