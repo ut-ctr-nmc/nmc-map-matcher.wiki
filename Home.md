@@ -26,6 +26,7 @@ This section contains a description of the branches and steps that are planned f
 * **arcgiscsv:** This branch is used to support a CSV format of georeferenced data that came from an ArcGIS export. This functionality will be added to the current development branch when the changes in the ver_1_1-dev branch are put into place, and this branch will then be deleted.
 
 As outlined in the list of branches above, the roadmap ahead is to:
+
 1. Complete the functionality currently being worked on in the dev branch.
 1. Update the relevant documentation.
 1. Merge the dev branch into master.
