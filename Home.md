@@ -18,4 +18,22 @@ This project appears in the TRB Annual Meeting 2015 program as a "practice-ready
 1. Follow the examples in the wiki pages on "[Theory of Operation](https://github.com/ut-ctr-nmc/nmc-map-matcher/wiki/Theory-of-Operation)" and so forth.
 
 ## Development Roadmap
-This section will contain a description of the branches and steps that are planned for future development.
+This section contains a description of the branches and steps that are planned for future development. The branches include:
+* **master:** Contains baseline functioning code. Unless otherwise noted, the documentation pertains to the functionality filed under the master branch.
+* **dev:** The working area for current development efforts. Efforts underway include fixing the the bus stop location  disambiguator, enabling the analysis of link curvature, code accelerations, and a simple sample. This code is not functioning because it is under development.
+* **dev-multistops:** Contains recent development efforts that were needed to allow shared stops within bus stop matching to be assigned to the same link among all bus trips. (In particular, transit_gtfs.py). The code runs, but the bus stop location disambiguator still needs work because it doesn't disambiguate in as many places as it needs to. This branch had recently been merged into the dev branch and will be deleted soon once the changes are merged into the master branch.
+* **ver_1_1-dev:** The main activity of this branch has been to reorganize the code and add an advanced set of command line parameters and import/export filter interfaces that allow any file format to be used for underlying topology, georeferenced data, and output. One of the underlying topology formats that is slated to be supported is the use of OpenStreetMap XML data. After the contents of dev are merged into master, the functionality from this branch will be added to the current development branch. (A simple merge won't be possible because a lot had changed since this branch was last worked on).
+* **arcgiscsv:** This branch is used to support a CSV format of georeferenced data that came from an ArcGIS export. This functionality will be added to the current development branch when the changes in the ver_1_1-dev branch are put into place, and this branch will then be deleted.
+
+As outlined in the list of branches above, the roadmap ahead is to:
+1. Complete the functionality currently being worked on in the dev branch.
+1. Update the relevant documentation.
+1. Merge the dev branch into master.
+1. Delete the dev-multistops branch.
+1. Add the functionality within ver_1_1-dev to the dev branch.
+1. Add the functionality in the arcgiscsv branch to the dev branch.
+1. Update the relevant documentation.
+1. Merge the dev branch into master.
+1. Delete the ver_1_1-dev and arcgiscsv branches.
+
+Further on, it will make sense to look at the addition of a user interface, support for more formats, and porting to a faster language.
