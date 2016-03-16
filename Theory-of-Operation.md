@@ -3,7 +3,9 @@ The theory of operation will be briefly described via an example workflow.
 Example: one already has a node-link network (referred as the "underlying topology") that covers the geographic area that is to be used in some kind of simulation or planning application.  One obtains a GTFS set from the region's transit agency for a particular recorded day.  The Path Match module is run to attempt to map the GTFS set to the underlying topology.  A Problem Report is then made to see where faults exist within either the network (e.g. missing links) or the GTFS set (e.g. insufficient shape GPS points).  Fixes are manually applied to the network based on what the Problem Report points to.  Path Refine is run to reroute with the fixes in place, and if hint points are needed to make a fix, such as making up for missing points in the GTFS set, then Path Refine performs rerouting according to the hints.  Then, Transit GTFS produces a series of files that are imported into a transit traffic simulator (etc.)
 
 This workflow roughly follows this diagram:
+
 ![Map matching workflow diagram](http://nmc-compute1.ctr.utexas.edu/images/map-matching-workflow.png)
+
 Specifically:
 * In the "Initial match" stage, one runs Path Match using GTFS shapes and underlying topology as inputs, and then runs a Problem Report.
 * In the "Fix underlying topology" stage, one uses one's own tools or something like Google Fusion Tables to evaluate the problem report and to apply any necessary repairs to the underlying topology.
