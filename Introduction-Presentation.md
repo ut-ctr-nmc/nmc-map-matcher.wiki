@@ -1,3 +1,1 @@
-This is a recording of a presentation given on March 2, 2015 at the Data Supported Transportation Operations and Planning (D-STOP) Annual Symposium. D-STOP is a USDOT University Transportation Tier 1 Center at the University of Texas at Austin. See [this website](http://ctr.utexas.edu/research/d-stop/) for more information.
-
-Please [proceed to the Vimeo site](http://player.vimeo.com/video/120973097) to access this introductory presentation.
+The best resource for a visual introduction to this map matching code is found as Part 1 of the [TRB Straight to Recording For All: Innovations in Public Transportation Planning and Modeling Utilizing General Transit Feed Specification (GTFS)](http://www.trb.org/PlanningForecasting/Blurbs/174385.aspx). The actual video may be accessed at https://player.vimeo.com/video/166261807.
