@@ -4,7 +4,7 @@ Example: one already has a node-link network (referred as the "underlying topolo
 
 This workflow roughly follows this diagram:
 
-![Map matching workflow diagram](http://nmc-compute1.ctr.utexas.edu/images/map-matching-workflow.png)
+![Map matching workflow diagram](https://utexas.box.com/v/map-matching-workflow-png)
 
 Specifically:
 * In the "Initial match" stage, one runs Path Match using GTFS shapes and underlying topology as inputs, and then runs a Problem Report.
