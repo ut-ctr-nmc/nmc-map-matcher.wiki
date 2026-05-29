@@ -13,7 +13,7 @@ This project appears in the TRB Annual Meeting 2015 program as a "practice-ready
 1. Download and install [Python 3.13 or later](https://www.python.org/downloads/).
 1. Install the shapely, pyproj, and networkx Python packages.
 1. Run sample codes `gtfs_small_sample.py` and `avl_osm_sample.py`.
-1. Visualize results using Google My Maps, QGIS, or other comparable software.
+1. Visualize CSV inputs and results using Google My Maps, QGIS, or other comparable software.
 
 ## Development Roadmap
 This section contains a description of the branches and steps that are planned for future development. The branches include:
