@@ -1,4 +1,4 @@
-Path Match is implemented in `nmc_mm_lib.path_engine`, class `PathEngine`. When instantiated, `PathEngine` takes a `PathEngine.Params` NamedTuple that has the following members:
+Path Match is implemented in `nmc_mm_lib.path_engine`, class `PathEngine`. When instantiated, `PathEngine` takes a `PathEngine.Params` NamedTuple that has the following members. Note that all units here are expressed in meters *only if* the *working CRS* is set to a projection that provides projections in meters, and that the projections are nearly Euclidian. The default `EPSG:3857` working CRS supposedly does this on a worldwide scale, although accuracy should improve if a more localized CRS is used.
 
 * **searchRadius:** Radius (m) to search from each GTFS shape point to perpendicular VISTA links.  (Default: 1000 ft)
 * **radiusPrimary:** Radius (m) to search from each GTFS shape point to VISTA link endpoints.  (Default: 350 ft)
@@ -13,6 +13,8 @@ Path Match is implemented in `nmc_mm_lib.path_engine`, class `PathEngine`. When 
 * **limitSimulPaths:** Number of proposed paths to maintain during pathfinding stage.  This is prioritized according to the calculated match cost.  This also directly affects the speed of pathfinding.  (Default: 8 paths)
 * **maxHops:** Maximum number of VISTA links to pursue in a path-finding operation.  This prevents the breadth-first pathfinder from getting too carried away.  (Default: 12 hops)
 * **tossRatio:** Disable the invalidation of short paths (default: 1.0)
+
+**NOTE** that if a CRS expressing distances in units other than *meters* would require all default parameters assuming *meters* to be explicitly provided in terms of the alternative units. Again, the map matching algorithm assumes a nearly Euclidian ("approximately flat Earth") measurement scheme.
 
 These are a couple key error messages that you may see:
 
