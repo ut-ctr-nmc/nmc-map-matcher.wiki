@@ -14,7 +14,7 @@ Path Match is implemented in `nmc_mm_lib.path_engine`, class `PathEngine`. When 
 * **maxHops:** Maximum number of VISTA links to pursue in a path-finding operation.  This prevents the breadth-first pathfinder from getting too carried away.  (Default: 12 hops)
 * **tossRatio:** Disable the invalidation of short paths (default: 1.0)
 
-**NOTE** that if a CRS expressing distances in units other than *meters* would require all default parameters assuming *meters* to be explicitly provided in terms of the alternative units. Again, the map matching algorithm assumes a nearly Euclidian ("approximately flat Earth") measurement scheme.
+**NOTE** that if a CRS expressing distances in units other than *meters* (e.g. U.S. American *feet*) would require all default parameters assuming *meters* to be explicitly provided in terms of the alternative units. Again, the map matching algorithm assumes a nearly Euclidian ("approximately flat Earth") measurement scheme.
 
 These are a couple key error messages that you may see:
 
