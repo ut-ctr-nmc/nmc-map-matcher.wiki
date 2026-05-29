@@ -24,5 +24,6 @@ The development roadmap is to:
 
 1. Add more free-standing samples that use more input formats.
 1. Accelerate map-matching with optimizations and concurrency.
+1. Add functionality for handling a live stream of incoming trackpoints and progressively map-matching them.
 1. Improve documentation on how to operate.
 1. How about creating a QGIS plug-in?
