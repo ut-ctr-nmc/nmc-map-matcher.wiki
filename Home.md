@@ -2,17 +2,17 @@ The NMC Map Matcher is designed to take a set of georeference points, such as GT
 
 Please use the Sidebar to navigate to the page of your choice.
 
-This documentation continues to be updated.  Also, a number of comments are provided from within the source code that may be of help.
+This documentation continues to be updated. Also, a number of comments are provided from within the source code that may be of help.
 
 ## Usage Notes
-This code had been written to support research activities within the Network Modeling Center, and continues to be an active resource for NMC activities. Version 2.0 improvements have brought about the shapely and pyproj back-ends that allow for customized georeferencing formats, and networkx that provides for efficient handling of large road networks. Sample codes include a free-standing "fake" set of small bus routes, and the mapping of real bus trajectories on a regional OpenStreetMap road network fetched from Overpass API.
+This code had been written to support research activities within the Network Modeling Center, and continues to be an active resource for NMC activities. Version 2.0 improvements have brought about the "shapely" and "pyproj" back-ends that allow for customized georeferencing formats, and "networkx" that provides for efficient handling of large road networks. Sample codes include a free-standing "fake" set of small bus routes, and the mapping of real bus trajectories on a regional OpenStreetMap road network fetched from Overpass API.
 
 ## Installation Notes
 This project appears in the TRB Annual Meeting 2015 program as a "practice-ready" paper. While this project contains functioning code, be advised that it takes some coding to apply for a particular purpose. The quickest way to get the code running with the samples on your computer is to do the following:
 
 1. Download and install [Python 3.13 or later](https://www.python.org/downloads/).
 1. Install the shapely, pyproj, and networkx Python packages.
-1. Run sample codes `gtfs_small_sample.py` and `avl_osm_sample.py`.
+1. Run sample codes `gtfs_small_sample.py` and `avl_osm_sample.py`. There is also `realtime_sample.py`.
 1. Visualize CSV inputs and results using Google My Maps, QGIS, or other comparable software.
 
 ## Development Roadmap
@@ -24,6 +24,5 @@ The development roadmap is to:
 
 1. Add more free-standing samples that use more input formats.
 1. Accelerate map-matching with optimizations and concurrency.
-1. Add functionality for handling a live stream of incoming trackpoints and progressively map-matching them.
-1. Improve documentation on how to operate.
+1. Improve documentation on how to use class methods and attributes.
 1. How about creating a QGIS plug-in?
